@@ -2,3 +2,6 @@
 beautifulsoup4
 bokeh==3.6.3
 mpld3==0.5.10
+pillow>=10.3.0 # not directly required, pinned by Snyk to avoid a vulnerability
+fonttools>=4.61.0 # not directly required, pinned by Snyk to avoid a vulnerability
+numpy>=1.22.2 # not directly required, pinned by Snyk to avoid a vulnerability
